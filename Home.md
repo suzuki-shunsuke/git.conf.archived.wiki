@@ -32,3 +32,10 @@ $ git branch -r --merged | grep "^ *origin/" | sed -e "s/origin\/\(.*\)/\1/" | x
 ```
 $ git branch -r | grep "^ *origin/"
 ```
+
+## 特定のブランチのログを見る(ブランチを切り替えないで)
+
+```
+$ git log ブランチ名
+```
+

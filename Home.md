@@ -17,3 +17,9 @@ https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81
 $ git checkout master
 $ git branch --merged | xargs git branch -d
 ```
+
+## 特定のリモートリポジトリのブランチ名の一覧が見たい
+
+```
+$ git branch -r | grep "^ *origin/"
+```

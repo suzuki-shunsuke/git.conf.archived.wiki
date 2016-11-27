@@ -18,6 +18,15 @@ $ git checkout master
 $ git branch --merged | xargs git branch -d
 ```
 
+## リモートのブランチを削除する
+
+HEADにマージされているリモートブランチを削除する
+
+```
+$ git branch -r --merged | grep "^ *origin/" | sed -e "s/origin\/\(.*\)/\1/" | xargs -I{} -n 1 -P 8 git push origin :{}
+```
+
+
 ## 特定のリモートリポジトリのブランチ名の一覧が見たい
 
 ```

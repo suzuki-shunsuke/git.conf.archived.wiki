@@ -6,3 +6,14 @@
 ```
 $ git diff --name-only HEAD..HEAD^2
 ```
+
+## 不要になったブランチを削除する
+
+https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%A9%9F%E8%83%BD-%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E7%AE%A1%E7%90%86
+
+現在作業中のブランチにマージ済みのブランチを調べるには git branch --merged を実行します。
+
+```
+$ git checkout master
+$ git branch --merged | xargs git branch -d
+```

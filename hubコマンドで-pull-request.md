@@ -2,7 +2,6 @@
 Usage: hub pull-request [-foc] [-b <BASE>] [-h <HEAD>] [-a <USERS>] [-M <MILESTONE>] [-l <LABELS>]
        hub pull-request -m <MESSAGE>
        hub pull-request -F <FILE> [--edit]
-       hub pull-request -i <ISSUE>
 ```
 
 GitHub Pull Requestを生成する。

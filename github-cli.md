@@ -23,3 +23,11 @@ ref: タグ
 environment: 環境を表す文字列(default: production)
 description:
 ```
+
+### deployment APIを使ってCLIでデプロイするイメージ
+
+```
+$ npm run deploy [-i] [-d description] <env> <TAG>
+```
+
+-i オプションでエディタが起動し、descriptionを記述できる
